@@ -1,6 +1,6 @@
 {
   "name": "@trading-planet/uikit",
-  "version": "0.60.0",
+  "version": "0.60.1",
   "description": "Set of UI components for tradingplanet projects",
   "main": "dist/index.cjs.js",
   "module": "dist/index.esm.js",
@@ -11,8 +11,8 @@
   "repository": "https://github.com/Matarwy/tradingplanet-toolkit/tree/main/packages/tradingplanet-uikit",
   "license": "MIT",
   "scripts": {
-    "start": "yarn storybook",
-    "build": "rollup -c",
+    "start": "node init && yarn storybook",
+    "build": "node init && rollup -c",
     "postbuild": "tsc -d --emitDeclarationOnly --declarationDir dist",
     "lint": "eslint 'src/**/*.{js,jsx,ts,tsx}'",
     "format:check": "prettier --check --loglevel error 'src/**/*.{js,jsx,ts,tsx}'",
@@ -21,7 +21,7 @@
     "storybook:build": "build-storybook",
     "test": "jest",
     "prepublishOnly": "yarn build",
-    "build-storybook": "build-storybook"
+    "build-storybook": "node init && build-storybook"
   },
   "jest": {
     "setupFilesAfterEnv": [
